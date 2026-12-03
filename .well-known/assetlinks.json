@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.vicoart.app",
+      "sha256_cert_fingerprints": [
+        "73:EC:29:E7:61:90:4D:80:00:E1:80:69:A2:2E:A9:85:61:FE:AD:3C:D9:34:55:88:00:46:3D:89:94:A9:E5:83"
+      ]
+    }
+  }
+]
